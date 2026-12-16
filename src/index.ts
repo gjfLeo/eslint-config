@@ -17,6 +17,7 @@ export default function gjfleo(
         ...stylisticConfig,
         overrides: {
           "antfu/if-newline": "off",
+          "antfu/reasonable-newline": "off",
           "curly": ["warn", "multi-line", "consistent"],
           "style/member-delimiter-style": "warn",
           "style/quotes": ["warn", "double", { avoidEscape: true, allowTemplateLiterals: "avoidEscape" }],
